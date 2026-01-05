@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Code Snippets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <h2>DevToolkit</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="snippets.html">Snippets</a>
+    <a href="tools.html">Tools</a>
+      <button onclick="toggleDarkMode()" class="dark-btn">🌙</button>
+  </div>
+</nav>
+
+
+<h2>Code Snippet Library</h2>
+
+<input 
+  type="text" 
+  id="searchInput" 
+  placeholder="Search code snippets..." 
+  onkeyup="searchSnippets()">
+
+<div class="card snippet">
+  <h3>JavaScript – Reverse String</h3>
+  <pre><code id="code1">
+function reverseString(str) {
+  return str.split('').reverse().join('');
+}
+  </code></pre>
+  <button onclick="copyCode('code1')">Copy</button>
+</div>
+
+<div class="card snippet">
+  <h3>Python – Hello World</h3>
+  <pre><code id="code2">
+print("Hello, World!")
+  </code></pre>
+  <button onclick="copyCode('code2')">Copy</button>
+</div>
+
+<div class="card snippet">
+  <h3>Java – Hello World</h3>
+  <pre><code id="code3">
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+  </code></pre>
+  <button onclick="copyCode('code3')">Copy</button>
+</div>
+
+<div class="card snippet">
+  <h3>C++ – Hello World</h3>
+  <pre><code id="code4">
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello, World!" << endl;
+    return 0;
+}
+  </code></pre>
+  <button onclick="copyCode('code4')">Copy</button>
+</div>
+
+<div class="card snippet">
+  <h3>HTML – Basic Page</h3>
+  <pre><code id="code5">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Page</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+</body>
+</html>
+  </code></pre>
+  <button onclick="copyCode('code5')">Copy</button>
+</div>
+
+<div class="card snippet">
+  <h3>CSS – Center Div</h3>
+  <pre><code id="code6">
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+  </code></pre>
+  <button onclick="copyCode('code6')">Copy</button>
+</div>
+
+<div class="card snippet">
+  <h3>SQL – Select All</h3>
+  <pre><code id="code7">
+SELECT * FROM users;
+  </code></pre>
+  <button onclick="copyCode('code7')">Copy</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

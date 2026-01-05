@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Developer Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+</nav>
+
+<h2>Developer Tools</h2>
+
+<h3>JSON Formatter</h3>
+<div class="card">
+  <h3>JSON Formatter</h3>
+
+  <textarea id="jsonInput" placeholder="Paste JSON here..."></textarea>
+  <br><br>
+  <button onclick="formatJSON()">Format JSON</button>
+
+  <pre id="jsonOutput"></pre>
+</div>
+
+<hr>
+
+<h3>Base64 Encoder / Decoder</h3>
+<div class="card">
+  <h3>Base64 Encoder / Decoder</h3>
+
+  <textarea id="base64Input" placeholder="Enter text here..."></textarea>
+  <br><br>
+
+  <button onclick="encodeBase64()">Encode</button>
+  <button onclick="decodeBase64()">Decode</button>
+
+  <pre id="base64Output"></pre>
+</div>
+
+
+<textarea id="base64Input" placeholder="Enter text here..."></textarea>
+<br><br>
+
+<button onclick="encodeBase64()">Encode</button>
+<button onclick="decodeBase64()">Decode</button>
+
+<pre id="base64Output"></pre>
+
+
+<textarea id="jsonInput" placeholder="Paste JSON here..."></textarea>
+<br><br>
+<button onclick="formatJSON()">Format JSON</button>
+
+<pre id="jsonOutput"></pre>
+
+<script src="script.js"></script>
+</body>
+</html>
